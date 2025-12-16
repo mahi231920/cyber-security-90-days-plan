@@ -1,0 +1,164 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>90-Day Cybersecurity Roadmap — Visual Chart</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>90‑Day Cybersecurity Roadmap — Visual Chart</h1>
+        <p>Phased plan (Days 1–90) split across Core Foundations, Web & System Hacking, Specialization & Portfolio.</p>
+      </div>
+      <div>
+        <button id="expandAll" class="toggle">Collapse / Expand All</button>
+      </div>
+    </header><main class="timeline">
+  <!-- PHASE 1 -->
+  <section class="phase phase-1">
+    <div class="phase-title">
+      <div class="phase-dot"></div>
+      <div>
+        <h2>PHASE 1 — Days 1 to 30</h2>
+        <small>Core Foundations</small>
+      </div>
+    </div>
+    <div class="weeks">
+      <article class="week">
+        <div class="meta"><b>Week 1</b><span>CS + Linux</span></div>
+        <div class="body">
+          <h3>CS50 basics & Linux</h3>
+          <p>Linux commands + TryHackMe Linux Fundamentals 1 & 2.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 2</b><span>Networking</span></div>
+        <div class="body">
+          <h3>Networking Basics</h3>
+          <p>OSI, IP, DNS, Ports. TryHackMe: Intro to Networking.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 3</b><span>Security</span></div>
+        <div class="body">
+          <h3>Security Fundamentals</h3>
+          <p>CIA triad, attacks, malware. TryHackMe Pre-Security.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 4</b><span>Tools</span></div>
+        <div class="body">
+          <h3>Basic Tools</h3>
+          <p>Nmap, Burp, Wireshark basics.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PHASE 2 -->
+  <section class="phase phase-2">
+    <div class="phase-title">
+      <div class="phase-dot"></div>
+      <div>
+        <h2>PHASE 2 — Days 31 to 60</h2>
+        <small>Web & System Hacking</small>
+      </div>
+    </div>
+    <div class="weeks">
+      <article class="week">
+        <div class="meta"><b>Week 5</b><span>Web</span></div>
+        <div class="body">
+          <h3>OWASP Top 10</h3>
+          <p>SQLi, XSS, CSRF, IDOR.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 6</b><span>PrivEsc</span></div>
+        <div class="body">
+          <h3>Privilege Escalation</h3>
+          <p>Linux & Windows PrivEsc techniques.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 7</b><span>AD</span></div>
+        <div class="body">
+          <h3>Active Directory</h3>
+          <p>Kerberos, LDAP, enumeration.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 8</b><span>Python</span></div>
+        <div class="body">
+          <h3>Python Automation</h3>
+          <p>Build small hacking scripts.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PHASE 3 -->
+  <section class="phase phase-3">
+    <div class="phase-title">
+      <div class="phase-dot"></div>
+      <div>
+        <h2>PHASE 3 — Days 61 to 90</h2>
+        <small>Specialization & Job Prep</small>
+      </div>
+    </div>
+    <div class="weeks">
+      <article class="week">
+        <div class="meta"><b>Week 9</b><span>Path</span></div>
+        <div class="body">
+          <h3>Choose Track</h3>
+          <p>SOC / Web Pentest / Bug Bounty.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 10</b><span>Projects</span></div>
+        <div class="body">
+          <h3>Portfolio</h3>
+          <p>Python tool + THM writeup.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 11</b><span>Cert</span></div>
+        <div class="body">
+          <h3>Certification</h3>
+          <p>Google Cybersecurity or ISC2 CC.</p>
+        </div>
+      </article>
+
+      <article class="week">
+        <div class="meta"><b>Week 12</b><span>Interview</span></div>
+        <div class="body">
+          <h3>Interview Prep</h3>
+          <p>Explain SQLi & PrivEsc clearly.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+  </div>  <script>
+    document.querySelectorAll('.phase').forEach(p => {
+      p.addEventListener('click', () => p.classList.toggle('collapsed'));
+    });
+
+    document.getElementById('expandAll').addEventListener('click', () => {
+      document.querySelectorAll('.phase').forEach(p => p.classList.toggle('collapsed'));
+    });
+  </script></body>
+</html>
